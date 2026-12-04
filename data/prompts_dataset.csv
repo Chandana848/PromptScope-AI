@@ -1,0 +1,76 @@
+prompt,label
+"help",Poor
+"write something",Poor
+"make it better",Poor
+"tell me about science",Poor
+"do my homework",Poor
+"create an app",Poor
+"explain this",Poor
+"I need code",Poor
+"fix the problem",Poor
+"give me ideas",Poor
+"summarize it",Poor
+"make a presentation",Poor
+"write an email",Poor
+"what should I do",Poor
+"design a logo",Poor
+"analyse data",Poor
+"make it professional",Poor
+"teach me math",Poor
+"generate content",Poor
+"plan my trip",Poor
+"help with Python",Poor
+"create a report",Poor
+"improve this prompt",Poor
+"make an image",Poor
+"build a website",Poor
+"Write a short article about renewable energy for a general audience.",Average
+"Explain photosynthesis in simple terms for a class assignment.",Average
+"Create a Python function that sorts a list of numbers.",Average
+"Suggest five healthy dinner recipes using vegetables.",Average
+"Draft an email asking my manager for a meeting next week.",Average
+"Summarize the main causes of climate change in three paragraphs.",Average
+"Give me marketing ideas for a small coffee shop.",Average
+"Write a travel plan for a three day visit to Delhi.",Average
+"Compare electric cars and petrol cars for new drivers.",Average
+"Make a study schedule for my upcoming biology exam.",Average
+"Explain how to use a dictionary in Python with examples.",Average
+"Create a social media post announcing a new bookstore.",Average
+"List the benefits and risks of remote work for employees.",Average
+"Write a product description for a reusable water bottle.",Average
+"Suggest ways to reduce food waste at home.",Average
+"Create interview questions for a junior web developer.",Average
+"Explain the water cycle for students aged twelve.",Average
+"Draft a polite response to a customer complaint.",Average
+"Give a beginner workout routine that needs no equipment.",Average
+"Summarize this meeting into key action items.",Average
+"Write a blog outline about learning a second language.",Average
+"Suggest names for a mobile budgeting application.",Average
+"Explain machine learning without technical jargon.",Average
+"Create a checklist for moving to a new apartment.",Average
+"Recommend books for someone learning graphic design.",Average
+"Act as a technical writer. Create a 600-word setup guide for a Python CLI aimed at beginner developers. Include prerequisites, numbered installation steps, a code block for each command, troubleshooting for two common errors, and a concise final checklist.",Good
+"You are a data analyst. Analyse the attached monthly sales table to identify the top three trends and two anomalies. State assumptions, calculate percentage changes, and return a Markdown report with sections: Executive Summary, Findings, Risks, and Recommended Actions.",Good
+"Draft a friendly but professional email to customers about a two-day shipping delay caused by severe weather. Keep it under 180 words, acknowledge the inconvenience, avoid promising a delivery date, and end with a support contact placeholder.",Good
+"Create a seven-day vegetarian meal plan for two adults with a budget of 5000 INR. Include breakfast, lunch, and dinner; use common Indian ingredients; list a consolidated shopping list; and format the answer as a table with estimated costs.",Good
+"As a Python tutor, explain recursion to a 14-year-old who knows functions but not algorithms. Use one everyday analogy, one annotated factorial example, three comprehension questions, and avoid advanced terminology.",Good
+"Design a responsive landing-page outline for an online coding course. Target high-school students. Provide a section-by-section wireframe, suggested headings, CTA copy, accessibility notes, and a mobile-first CSS component list. Do not write full code.",Good
+"Review the following job description for bias and clarity. Return a table containing the original phrase, concern, and inclusive rewrite. Preserve technical requirements and do not infer protected characteristics not mentioned in the text.",Good
+"Plan a three-day Bengaluru itinerary for two first-time visitors travelling in July. Prioritize public transport and indoor alternatives for rain. Include morning, afternoon, evening, approximate travel time, and a daily budget in INR.",Good
+"Write a JSON schema and an example JSON object for a library-book API response. Include id, title, author, publication_year, availability, and optional due_date. Explain validation rules in no more than five bullet points.",Good
+"Create a rubric for evaluating student presentations on renewable energy. Use four performance levels and five criteria: accuracy, evidence, structure, delivery, and citations. Give each criterion a weight totaling 100 and format as a Markdown table.",Good
+"Act as an editor. Rewrite the supplied paragraph for clarity while preserving its meaning and neutral tone. Limit sentences to 22 words, remove jargon where possible, then list every substantive change with a short reason.",Good
+"Produce a risk register for launching a small ecommerce site. Include at least eight risks across security, payments, delivery, and customer support. For each include likelihood, impact, mitigation, owner role, and review frequency in CSV format.",Good
+"Explain the differences between supervised and unsupervised learning for a beginner audience. Use a two-column comparison table, two concrete examples per category, and end with a five-question self-check quiz with answers hidden below a divider.",Good
+"Build a content calendar for a local bakery's Instagram account for four weeks. Post three times weekly. For every post include date, format, topic, caption concept, visual direction, and one call to action. Use a warm, community-focused voice.",Good
+"Write unit tests with pytest for a function that converts Celsius to Fahrenheit. Cover normal values, negative values, zero, floats, and invalid non-numeric input. Return only a complete test file and state any assumptions in comments.",Good
+"Create a 10-slide presentation outline about cyber safety for students aged 13 to 16. Each slide needs a title, three short bullets, and one visual suggestion. Cover passwords, phishing, privacy, reporting, and respectful online behavior.",Good
+"Analyse a survey with 120 responses about remote learning. Describe how to clean missing answers, calculate the satisfaction distribution, compare two cohorts, and report limitations. Present the workflow as reproducible pandas pseudocode plus a short narrative.",Good
+"Draft a customer-support macro for refund requests received after the stated policy window. Be empathetic, cite a placeholder policy link, offer one permitted alternative, do not blame the customer, and use variables for name and order number.",Good
+"Generate an accessible HTML form specification for event registration. Include required fields, labels, validation messages, keyboard behavior, error summary, and privacy notice. Return a semantic element outline rather than executable HTML.",Good
+"Create a comparison of solar, wind, and hydro power for a school report. Include upfront cost, reliability, environmental trade-offs, suitable regions, and limitations. Cite where evidence would be needed and keep the response below 700 words.",Good
+"As a project manager, turn the following feature request into user stories and acceptance criteria. Include priorities, dependencies, open questions, and a definition of done. Format the result as a Markdown backlog table.",Good
+"Write a balanced 500-word briefing on the benefits and limitations of generative AI in education. Audience: school administrators. Include implementation safeguards, data privacy considerations, and three measurable success indicators.",Good
+"Plan a beginner-friendly lesson on fractions for a 45-minute class of 25 students. State learning objectives, materials, timed activities, formative assessment, differentiation for struggling learners, and an exit ticket.",Good
+"Convert these meeting notes into an action register. Identify owner, deadline, decision, blocker, and next step for each item. Use Unknown where the notes do not specify a value; do not invent dates or people.",Good
+"Propose an A/B test for an ecommerce checkout page with a goal of reducing cart abandonment. Define hypothesis, primary metric, guardrail metrics, audience, sample-size assumptions, duration criteria, and how to interpret an inconclusive result.",Good

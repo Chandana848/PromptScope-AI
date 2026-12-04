@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.streamlit/
+*.py[cod]
+models/*.pkl
+models/metrics.json
+!models/.gitkeep
+.venv/
+venv/
